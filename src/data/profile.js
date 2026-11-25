@@ -50,20 +50,20 @@ export const profile = {
 
   // Tiêu đề chính dạng text và HTML gradient (chỉ 1 cụm gradient thanh lịch)
   heroHeadline:
-    'Fullstack Software Engineer: xây dựng sản phẩm web chịu tải cao, dashboard dữ liệu và bản đồ số tương tác.',
+    'Fullstack Software Engineer: xây dựng ứng dụng web, CMS quản trị, dashboard dữ liệu và bản đồ số tương tác.',
   heroHeadlineEn:
-    'Fullstack Software Engineer building high-traffic web products, data dashboards & interactive maps.',
+    'Fullstack Software Engineer building web applications, data dashboards & interactive maps.',
   heroHeadlineHtml:
-    'Xây dựng <span class="gradient-amber text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-cyan-400 font-extrabold">Sản phẩm Web tải cao, Dashboard Dữ liệu</span> &amp; Bản đồ số Tương tác.',
+    'Xây dựng <span class="gradient-amber text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-cyan-400 font-extrabold">Ứng dụng Web, Dashboard Dữ liệu</span> &amp; Bản đồ số Tương tác.',
   heroHeadlineHtmlEn:
-    'Building <span class="gradient-amber text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-cyan-400 font-extrabold">High-Traffic Web Products, Data Dashboards</span> &amp; Interactive Maps.',
+    'Building <span class="gradient-amber text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-cyan-400 font-extrabold">Web Applications, Data Dashboards</span> &amp; Interactive Maps.',
 
   // Bio ngắn (~50 từ) chuẩn phạm vi công việc
   get lead() {
-    return 'Software Engineer tại <strong class="text-slate-900 dark:text-white font-bold">VCCorp</strong> từ 2019, làm chủ sản phẩm end-to-end: từ thiết kế CSDL MySQL, API Laravel đến giao diện Vue.js. Mình xây dựng tầng dữ liệu và công cụ phía sau các sản phẩm lưu lượng lớn: <strong class="text-amber-700 dark:text-amber-400 font-bold">mô hình dữ liệu MySQL + Redis và web quản trị cho hệ thống Shortlink phục vụ hơn 2 triệu lượt click</strong>, <strong class="text-cyan-700 dark:text-cyan-400 font-bold">nền tảng gợi ý nội dung &amp; A/B testing tự phục vụ (40 sites, 309 boxes)</strong>, và <strong class="text-emerald-700 dark:text-emerald-400 font-bold">bản đồ WebGIS đạt 60 FPS trên di động</strong> cho 02 cổng thông tin Nhà nước.'
+    return 'Software Engineer tại <strong class="text-slate-900 dark:text-white font-bold">VCCorp</strong> từ 2019, phát triển sản phẩm từ thiết kế CSDL MySQL, API Laravel đến giao diện Vue.js: <strong class="text-amber-700 dark:text-amber-400 font-bold">CMS quản trị, đồng bộ key Redis và dashboard thống kê (2M+ clicks) cho hệ thống Dynamic QR &amp; Shortlink</strong>, <strong class="text-cyan-700 dark:text-cyan-400 font-bold">nền tảng gợi ý nội dung &amp; A/B testing tự phục vụ (40 sites, 309 boxes)</strong>, và <strong class="text-emerald-700 dark:text-emerald-400 font-bold">bản đồ WebGIS đạt 60 FPS trên di động</strong> cho 02 cổng thông tin Nhà nước.'
   },
   get leadEn() {
-    return 'Software Engineer at <strong class="text-slate-900 dark:text-white font-bold">VCCorp</strong> since 2019, owning products end-to-end, from MySQL schema and Laravel APIs to Vue.js interfaces. I build the data layer and tooling behind high-traffic products: the <strong class="text-amber-700 dark:text-amber-400 font-bold">MySQL + Redis data model and admin platform for a shortlink system serving 2M+ clicks</strong>, a <strong class="text-cyan-700 dark:text-cyan-400 font-bold">self-service recommendation &amp; A/B testing platform (40 sites, 309 boxes)</strong>, and <strong class="text-emerald-700 dark:text-emerald-400 font-bold">WebGIS maps running at 60 FPS on mobile</strong> for two government portals.'
+    return 'Software Engineer at <strong class="text-slate-900 dark:text-white font-bold">VCCorp</strong> since 2019, building web applications from MySQL schemas and Laravel APIs to Vue.js interfaces: the <strong class="text-amber-700 dark:text-amber-400 font-bold">admin CMS, Redis key sync, and analytics dashboard (2M+ clicks) for Dynamic QR &amp; Shortlink</strong>, a <strong class="text-cyan-700 dark:text-cyan-400 font-bold">self-service recommendation &amp; A/B testing platform (40 sites, 309 boxes)</strong>, and <strong class="text-emerald-700 dark:text-emerald-400 font-bold">WebGIS maps running at 60 FPS on mobile</strong> for two government portals.'
   },
 
   // Badge trạng thái đầu Hero
@@ -173,8 +173,8 @@ export const profile = {
         suffix: 'M+',
         value: '2M+',
         valueEn: '2M+',
-        label: 'Lượt click hệ thống Shortlink',
-        labelEn: 'Shortlink clicks served',
+        label: 'Clicks thống kê trên CMS Shortlink',
+        labelEn: 'Clicks tracked via Shortlink CMS',
         color: 'cyan',
       },
       {

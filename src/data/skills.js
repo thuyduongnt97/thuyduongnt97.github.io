@@ -50,11 +50,11 @@ export const pillars = [
       { label: 'VirusTotal / REST API', labelEn: 'VirusTotal / REST API', value: 'Production', valueEn: 'Production' },
     ],
     deliverables: [
-      'Thiết kế mô hình dữ liệu MySQL, cấu trúc key-value Redis và web quản trị <strong class="text-cyan-700 dark:text-cyan-400 font-bold">Laravel/Vue.js</strong> cho nền tảng <strong class="text-slate-900 dark:text-white font-bold">Dynamic QR &amp; Shortlink</strong> (<strong class="text-amber-700 dark:text-amber-400 font-bold">2M+ clicks</strong>, đỉnh ~240K/ngày) kèm quét link độc hại bằng VirusTotal API.',
+      'Thiết kế mô hình dữ liệu MySQL, đồng bộ cấu trúc key-value lên Redis và xây dựng CMS quản trị <strong class="text-cyan-700 dark:text-cyan-400 font-bold">Laravel/Vue.js</strong> cho nền tảng <strong class="text-slate-900 dark:text-white font-bold">Dynamic QR &amp; Shortlink</strong> (thống kê <strong class="text-amber-700 dark:text-amber-400 font-bold">2M+ clicks</strong>) kèm quét link độc hại bằng VirusTotal API.',
       'Phát triển công cụ <strong>Ads Demo Simulator (adsdemo.admicro.vn)</strong> và bảo trì, vá lỗi bảo mật (<strong>Security Patching</strong>) cho <strong>AdServing, TagManager, Adsponsor</strong>.',
     ],
     deliverablesEn: [
-      'Designed the MySQL schema, Redis key-value contract, and <strong class="text-cyan-700 dark:text-cyan-400 font-bold">Laravel/Vue.js</strong> admin platform for <strong class="text-slate-900 dark:text-white font-bold">Dynamic QR &amp; Shortlink</strong> (<strong class="text-amber-700 dark:text-amber-400 font-bold">2M+ clicks</strong>, peak ~240K/day) with VirusTotal URL scanning.',
+      'Designed the MySQL schema, Redis key-value sync, and <strong class="text-cyan-700 dark:text-cyan-400 font-bold">Laravel/Vue.js</strong> admin CMS for <strong class="text-slate-900 dark:text-white font-bold">Dynamic QR &amp; Shortlink</strong> (tracking <strong class="text-amber-700 dark:text-amber-400 font-bold">2M+ clicks</strong>) with VirusTotal URL scanning.',
       'Built <strong>Ads Demo Simulator (adsdemo.admicro.vn)</strong> and executed query optimization &amp; <strong>security patching</strong> for <strong>AdServing, TagManager, and Adsponsor</strong>.',
     ],
     chips: ['PHP Laravel', 'MySQL Schema', 'Redis (Key Design)', 'VirusTotal API', 'CodeIgniter'],
@@ -161,9 +161,9 @@ export const detailedTable = [
     percent: 94,
     color: 'purple',
     deliverables:
-      'Thiết kế CSDL MySQL, cấu trúc key-value Redis, VirusTotal scan và trang quản trị Laravel/Vue.js cho Dynamic QR &amp; Shortlink (<code>short.bizfly.vn</code>, 2M+ clicks, đỉnh ~240K/ngày); xây dựng nền tảng A/B Testing (40 sites, 309 boxes) và AdsDemo.',
+      'Thiết kế CSDL MySQL, đồng bộ key-value Redis, VirusTotal scan và CMS quản trị Laravel/Vue.js cho Dynamic QR &amp; Shortlink (<code>short.bizfly.vn</code>, thống kê 2M+ clicks); xây dựng nền tảng A/B Testing (40 sites, 309 boxes) và AdsDemo.',
     deliverablesEn:
-      'Designed MySQL schemas, Redis key-value contracts, VirusTotal scanning, and Laravel/Vue.js admin platform for Dynamic QR &amp; Shortlink (<code>short.bizfly.vn</code>, 2M+ clicks, peak ~240K/day); built A/B Testing platform (40 sites, 309 boxes) and AdsDemo.',
+      'Designed MySQL schemas, Redis key-value sync, VirusTotal scanning, and Laravel/Vue.js admin CMS for Dynamic QR &amp; Shortlink (<code>short.bizfly.vn</code>, 2M+ clicks tracked); built A/B Testing platform (40 sites, 309 boxes) and AdsDemo.',
   },
   {
     id: 'vue-ecosystem',

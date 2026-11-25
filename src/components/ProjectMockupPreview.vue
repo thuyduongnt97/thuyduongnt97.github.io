@@ -249,8 +249,8 @@ const hasSandbox = computed(() => ['landing-pages', 'government-map', 'experimen
 
             <div class="routing-stats-grid">
               <div class="routing-stat-box">
-                <span class="stat-number text-sky-400">~240K</span>
-                <span class="stat-name">Peak clicks/ngày</span>
+                <span class="stat-number text-sky-400">Redis</span>
+                <span class="stat-name">Real-time Sync</span>
               </div>
               <div class="routing-stat-box">
                 <span class="stat-number text-emerald-400">25–60ms</span>
@@ -258,7 +258,7 @@ const hasSandbox = computed(() => ['landing-pages', 'government-map', 'experimen
               </div>
               <div class="routing-stat-box">
                 <span class="stat-number text-amber-300">2M+</span>
-                <span class="stat-name">Total Clicks</span>
+                <span class="stat-name">Clicks Tracked</span>
               </div>
             </div>
 

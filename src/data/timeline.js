@@ -88,19 +88,19 @@ export const careerMilestones = [
     award: 'Nhân viên Xuất sắc 2022 & 2023',
     badges: [{ label: '🏆 Nhân viên Xuất sắc 2022 & 2023', labelEn: '🏆 Outstanding Employee 2022 & 2023', color: 'amber' }],
     bulletPoints: [
-      'Thiết kế mô hình dữ liệu MySQL, <strong class="text-amber-700 dark:text-amber-400 font-bold">cấu trúc key-value trên Redis</strong> và nền tảng quản trị <strong class="text-cyan-700 dark:text-cyan-400 font-bold">Laravel/Vue.js</strong> cho <strong class="text-slate-900 dark:text-white font-bold">Dynamic QR &amp; Shortlink (short.bizfly.vn)</strong> phục vụ <strong class="text-amber-700 dark:text-amber-400 font-bold">hơn 2 triệu clicks</strong> (đỉnh <strong class="text-amber-700 dark:text-amber-400 font-bold">~240.000 clicks/ngày</strong>, redirect 25–60 ms); tích hợp <strong>VirusTotal API</strong> chặn link độc hại và vẽ biểu đồ phân tích từ REST API Log.',
+      'Thiết kế mô hình dữ liệu MySQL, đồng bộ <strong class="text-amber-700 dark:text-amber-400 font-bold">cấu trúc key-value lên Redis</strong> và xây dựng CMS quản trị <strong class="text-cyan-700 dark:text-cyan-400 font-bold">Laravel/Vue.js</strong> cho <strong class="text-slate-900 dark:text-white font-bold">Dynamic QR &amp; Shortlink (short.bizfly.vn)</strong> (redirect 25–60 ms qua Redis); tích hợp <strong>VirusTotal API</strong> chặn link độc hại và vẽ biểu đồ thống kê <strong class="text-amber-700 dark:text-amber-400 font-bold">2M+ clicks</strong> từ REST API Log.',
       'Phát triển công cụ <strong>AdsDemo</strong> xem trước và chia sẻ quảng cáo đa định dạng trong ngữ cảnh web PC/Mobile thực tế; bảo trì và vá lỗi bảo mật cho <strong>AdServing, TagManager, Adsponsor</strong>.',
       'Xây dựng 02 chuyên đề bản đồ tương tác cho <strong>Báo Giao Thông</strong> (22 dự án cao tốc &amp; 12 tuyến hầm) bằng <strong>MapSVG.js, TweenMax, Draggable</strong> và chuỗi bài <strong>Emagazine trên báo CafeF</strong>.',
     ],
     bulletPointsEn: [
-      'Designed the MySQL data model, <strong class="text-amber-700 dark:text-amber-400 font-bold">Redis key-value contract</strong>, and <strong class="text-cyan-700 dark:text-cyan-400 font-bold">Laravel/Vue.js</strong> admin platform for <strong class="text-slate-900 dark:text-white font-bold">Dynamic QR &amp; Shortlink (short.bizfly.vn)</strong> serving <strong class="text-amber-700 dark:text-amber-400 font-bold">2M+ clicks</strong> (peak <strong class="text-amber-700 dark:text-amber-400 font-bold">~240K/day</strong>, 25–60 ms redirects); integrated <strong>VirusTotal API</strong> scanning and REST API analytics charts.',
+      'Designed the MySQL data model, synced the <strong class="text-amber-700 dark:text-amber-400 font-bold">Redis key-value contract</strong>, and built the <strong class="text-cyan-700 dark:text-cyan-400 font-bold">Laravel/Vue.js</strong> admin CMS for <strong class="text-slate-900 dark:text-white font-bold">Dynamic QR &amp; Shortlink (short.bizfly.vn)</strong> (25–60 ms redirects via Redis); integrated <strong>VirusTotal API</strong> scanning and REST API analytics charts tracking <strong class="text-amber-700 dark:text-amber-400 font-bold">2M+ clicks</strong>.',
       'Built <strong>AdsDemo Simulator</strong> to preview and share ad units inside live PC/Mobile pages; handled maintenance and security patching for <strong>AdServing, TagManager, and Adsponsor</strong>.',
       'Created 02 interactive editorial maps for <strong>Giao Thong News</strong> (22 expressways &amp; 12 road tunnels) using <strong>MapSVG.js, TweenMax, and Draggable</strong>, plus interactive <strong>Emagazines on CafeF</strong>.',
     ],
     summary:
-      'Làm chủ tầng dữ liệu MySQL + Redis key contract và web quản trị cho Dynamic QR/Shortlink (2M+ clicks, đỉnh ~240K/ngày); phát triển AdsDemo, bản đồ Báo Giao Thông và Emagazine CafeF.',
+      'Xây dựng CMS quản trị, tầng dữ liệu MySQL + đồng bộ key Redis và dashboard thống kê (2M+ clicks) cho Dynamic QR/Shortlink; phát triển AdsDemo, bản đồ Báo Giao Thông và Emagazine CafeF.',
     summaryEn:
-      'Owned the MySQL + Redis key contract and admin platform for Dynamic QR/Shortlink (2M+ clicks, peak ~240K/day); built AdsDemo, Giao Thong interactive maps, and CafeF Emagazines.',
+      'Built the admin CMS, MySQL + Redis key sync, and analytics dashboard (2M+ clicks) for Dynamic QR/Shortlink; developed AdsDemo, Giao Thong interactive maps, and CafeF Emagazines.',
     icon: 'briefcase',
   },
   {

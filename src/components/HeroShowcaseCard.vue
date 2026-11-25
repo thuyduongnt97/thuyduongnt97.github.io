@@ -354,7 +354,7 @@ onBeforeUnmount(() => {
       </ol>
 
       <div class="arch-metrics-bar">
-        <span class="pill-metric pill-metric--amber">⚡ {{ pick('Đỉnh ~240K clicks/ngày', 'Peak ~240K clicks/day') }}</span>
+        <span class="pill-metric pill-metric--amber">⚡ {{ pick('MySQL ⇄ Redis Sync', 'MySQL ⇄ Redis Sync') }}</span>
         <span class="pill-metric pill-metric--cyan">🛡 2M+ Clicks · VirusTotal</span>
       </div>
     </div>
