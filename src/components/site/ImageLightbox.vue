@@ -34,6 +34,10 @@ function onClick(event) {
 
 <style scoped>
 .lightbox {
+  /* Tailwind preflight đặt margin: 0 cho mọi phần tử, làm mất margin: auto mặc định
+     căn giữa <dialog> modal: phải đặt lại, nếu không ảnh dính góc trên bên trái. */
+  inset: 0;
+  margin: auto;
   width: min(1200px, 94vw);
   max-height: 92vh;
   padding: 0;
