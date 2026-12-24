@@ -51,11 +51,21 @@ export function useLocale() {
     return locale.value === 'en' && enVal !== undefined && enVal !== null && enVal !== '' ? enVal : viVal
   }
 
+  /**
+   * Đọc chuỗi song ngữ dạng { vi, en }; chuỗi thường trả về nguyên vẹn.
+   * @param {string | { vi: string, en?: string } | undefined} value
+   */
+  function t(value) {
+    if (value == null || typeof value === 'string') return value ?? ''
+    return pick(value.vi, value.en)
+  }
+
   return {
     locale,
     isEn,
     setLocale,
     toggleLocale,
     pick,
+    t,
   }
 }

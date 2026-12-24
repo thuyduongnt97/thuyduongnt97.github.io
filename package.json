@@ -2,13 +2,15 @@
   "name": "thuyduongnt97-profile",
   "private": true,
   "version": "1.0.0",
-  "description": "Trang profile cá nhân của Thuỳ Dương — Vue 3 + Vite",
+  "description": "Trang profile cá nhân của Thùy Dương — Vue 3 + Vite",
   "type": "module",
   "scripts": {
-    "cv:pdf": "node scripts/generate-cv-pdf.mjs",
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "cv:pdf": "node scripts/generate-cv-pdf.mjs vi && node scripts/generate-cv-pdf.mjs en",
+    "og:image": "node scripts/generate-og-image.mjs"
   },
   "dependencies": {
     "vue": "^3.5.42"

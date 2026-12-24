@@ -1,22 +1,19 @@
 <!DOCTYPE html>
-<html lang="vi" class="dark scroll-smooth" data-theme="dark">
+<html lang="vi" class="dark" data-theme="dark">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nguyễn Thị Thùy Dương — Fullstack Software Engineer</title>
-  <meta name="theme-color" content="#06090F">
-
+  <meta name="theme-color" content="#07080c">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
     rel="stylesheet">
 
-  <!-- Theme early init to avoid flash -->
+  <!-- Khởi tạo theme trước khi vẽ trang để tránh nháy màu -->
   <script>
     (function () {
       var d = document.documentElement;
@@ -25,21 +22,20 @@
       try { t = localStorage.getItem('theme'); } catch (e) { }
       if (t !== 'light' && t !== 'dark') t = 'dark';
       d.setAttribute('data-theme', t);
-      if (t === 'dark') {
-        d.classList.add('dark');
-      } else {
-        d.classList.remove('dark');
-      }
+      d.classList.toggle('dark', t === 'dark');
       var meta = d.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', t === 'light' ? '#f8fafc' : '#06090F');
+      if (meta) meta.setAttribute('content', t === 'light' ? '#f6f6fa' : '#07080c');
+      try {
+        var l = localStorage.getItem('portfolio_locale');
+        if (l === 'en' || l === 'vi') d.lang = l;
+      } catch (e) { }
     })();
   </script>
 </head>
 
-<body
-  class="bg-slate-50 text-slate-900 dark:bg-[#06090F] dark:text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-slate-950 transition-colors duration-300">
+<body>
   <div id="app"></div>
-  <noscript>Trang này cần bật JavaScript để hiển thị. Bạn có thể <a href="/cv-thuyduong.pdf" download="NguyenThiThuyDuong_SoftwareEngineer.pdf">tải CV của Nguyễn Thị Thùy Dương (PDF)</a>.</noscript>
+  <noscript>Trang này cần bật JavaScript. Bạn có thể <a href="/cv-thuyduong.html">xem CV của Nguyễn Thị Thùy Dương</a> hoặc <a href="/cv-thuyduong.pdf" download="NguyenThiThuyDuong_SoftwareEngineer.pdf">tải CV (PDF)</a>. <span lang="en">English: <a href="/cv-thuyduong-en.html">CV online</a> · <a href="/cv-thuyduong-en.pdf" download="NguyenThiThuyDuong_SoftwareEngineer_EN.pdf">PDF</a>.</span></noscript>
   <script type="module" src="/src/main.js"></script>
 </body>
 

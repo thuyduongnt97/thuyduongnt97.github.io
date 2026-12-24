@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<!-- Template ảnh chia sẻ 1200×630. Chạy: npm run og:image. Số liệu khớp public/cv-thuyduong.html. -->
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative; padding: 64px 72px; color: #eceef4; font-family: 'Be Vietnam Pro', sans-serif;
+    background:
+      radial-gradient(circle at 8% 0%, rgba(139, 92, 246, .35), transparent 45%),
+      radial-gradient(circle at 100% 100%, rgba(34, 211, 238, .22), transparent 50%),
+      #07080c;
+  }
+  body::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 56px 56px; mask-image: radial-gradient(ellipse 80% 70% at 30% 20%, #000 30%, transparent 75%);
+  }
+  .top { position: relative; display: flex; justify-content: space-between; align-items: center; }
+  .logo { display: flex; align-items: center; gap: 14px; font: 600 20px 'JetBrains Mono', monospace; color: #a3a9b9; }
+  .logo b { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; color: #fff; font-size: 19px;
+    background: linear-gradient(120deg, #a78bfa, #60a5fa, #22d3ee); }
+  h1 { position: relative; margin-top: 56px; font-size: 76px; line-height: 1; font-weight: 800; letter-spacing: -3px; }
+  .role { position: relative; margin-top: 18px; font-size: 34px; font-weight: 700; letter-spacing: -.5px;
+    background: linear-gradient(120deg, #a78bfa, #60a5fa, #22d3ee); -webkit-background-clip: text; color: transparent; }
+  .stack { position: relative; margin-top: 10px; color: #8a90a2; font: 500 20px 'JetBrains Mono', monospace; }
+  .stats { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 52px; }
+  .stat { padding: 20px 22px; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; background: rgba(255,255,255,.04); }
+  .stat b { display: block; font-size: 36px; font-weight: 800; letter-spacing: -1px;
+    background: linear-gradient(120deg, #a78bfa, #60a5fa, #22d3ee); -webkit-background-clip: text; color: transparent; }
+  .stat span { display: block; margin-top: 6px; color: #a3a9b9; font-size: 17px; line-height: 1.35; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="logo"><b>TD</b>thuyduongnt97.github.io</div>
+    <div class="logo">VCCorp · 7+ năm</div>
+  </div>
+  <h1>Nguyễn Thị Thùy Dương</h1>
+  <p class="role">Fullstack Software Engineer</p>
+  <p class="stack">Vue.js · React Native · PHP/Laravel · MySQL · Redis</p>
+  <div class="stats">
+    <div class="stat"><b>309 box</b><span>A/B Testing trên 40 trang báo</span></div>
+    <div class="stat"><b>−92%</b><span>GeoJSON cho 2 cổng TT Nhà nước</span></div>
+    <div class="stat"><b>3 tuần</b><span>App ShortLink bằng React Native</span></div>
+    <div class="stat"><b>3×</b><span>Nhân viên Xuất sắc VCCorp</span></div>
+  </div>
+</body>
+</html>

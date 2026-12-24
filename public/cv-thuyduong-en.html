@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
-    content="CV Nguyen Thi Thuy Duong — Frontend Developer (Vue.js, Component Architecture & Performance Optimization). 6+ years of experience building high-traffic web applications at VCCorp (since 2019).">
+    content="CV Nguyen Thi Thuy Duong — Fullstack Software Engineer (Vue.js, React Native, PHP/Laravel). 7+ years building web, mobile and AdTech products at VCCorp.">
   <meta name="color-scheme" content="light">
-  <title>CV — Nguyen Thi Thuy Duong — Frontend Developer</title>
+  <title>CV — Nguyen Thi Thuy Duong — Fullstack Software Engineer</title>
   <style>
     @page {
       size: A4;
@@ -222,6 +222,15 @@
       line-height: 1.55;
     }
 
+    .skills-list {
+      padding-left: 0;
+      list-style: none;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .skills-list li {
+      margin-bottom: 2px;
+    }
     .skills-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -272,6 +281,12 @@
       font-weight: 700;
     }
 
+    .career-note {
+      margin-top: 4px;
+      color: #64748b;
+      font-size: 11px;
+    }
+
     .project {
       margin-top: 10px;
       break-inside: avoid;
@@ -292,9 +307,9 @@
 
     .tech-stack {
       margin-top: 3px;
-      color: #526174;
+      color: #0f766e;
       font-size: 11px;
-      font-style: italic;
+      line-height: 1.4;
     }
 
     ul {
@@ -303,86 +318,191 @@
     }
 
     li {
-      margin-bottom: 4px;
-      line-height: 1.5;
+      margin-bottom: 3px;
+      padding-left: 1px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
     }
 
     .samples {
       margin-top: 5px;
-      color: #526174;
+      color: #64748b;
       font-size: 11px;
     }
 
-    .separator {
-      margin: 0 6px;
+    .samples a {
+      display: inline;
+      text-decoration: underline;
+      text-decoration-color: #b3d8d2;
+      text-underline-offset: 2px;
+    }
+
+    .samples .separator {
+      padding: 0 6px;
       color: #94a3b8;
-    }
-
-    .education {
-      margin-top: 14px;
-    }
-
-    .awards {
-      padding-left: 16px;
-    }
-
-    .awards li {
-      margin-bottom: 4px;
-    }
-
-    .page-footer {
-      display: flex;
-      justify-content: space-between;
-      padding-top: 6px;
-      margin-top: 8px;
-      border-top: 1px solid #dce4eb;
-      color: #94a3b8;
-      font-size: 10px;
     }
 
     .continuation-header {
       display: flex;
       justify-content: space-between;
-      padding-bottom: 8px;
-      margin-bottom: 10px;
+      gap: 12px;
+      padding-bottom: 10px;
+      margin-bottom: 17px;
       border-bottom: 1px solid #dce4eb;
       color: #526174;
-      font-size: 11px;
+      font-size: 11.5px;
+    }
+
+    .continuation-header strong {
+      font-size: 12px;
     }
 
     .school {
-      margin-top: 12px;
+      margin-top: 16px;
+      break-inside: avoid;
     }
 
-    .jd-match {
-      color: #0f766e;
-      font-weight: 700;
+    .education p+p {
+      margin-top: 4px;
+    }
+
+    .awards {
+      margin-top: 6px;
+    }
+
+    .page-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 12px;
+      padding-top: 8px;
+      border-top: 1px solid #dce4eb;
+      color: #64748b;
+      font-size: 10px;
+    }
+
+    .page-footer a {
+      color: inherit;
+    }
+
+    .cv-page--continued .continuation-header {
+      margin-bottom: 8px;
+    }
+
+    .cv-page--continued section {
+      margin-top: 6px;
+    }
+
+    .cv-page--continued .project {
+      margin-top: 4px;
+    }
+
+    .cv-page--continued .school {
+      margin-top: 6px;
+    }
+
+    .cv-page--continued .education {
+      margin-top: 6px;
+    }
+
+    @media screen and (max-width: 820px) {
+      .toolbar {
+        padding: 0 16px;
+      }
+
+      .cv-page {
+        width: calc(100% - 32px);
+        min-height: 0;
+        padding: 28px;
+      }
+    }
+
+    @media screen and (max-width: 520px) {
+      body {
+        font-size: 13px;
+      }
+
+      .toolbar {
+        margin-top: 16px;
+      }
+
+      .toolbar p {
+        width: 100%;
+      }
+
+      .toolbar-actions {
+        width: 100%;
+      }
+
+      .toolbar-actions>* {
+        flex: 1;
+        padding-inline: 10px;
+      }
+
+      .cv-page {
+        padding: 24px 20px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .exp-header,
+      .continuation-header {
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+
+      .contact-info {
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      .project-period {
+        display: block;
+        margin-top: 2px;
+      }
+
+      .page-footer {
+        font-size: 9px;
+      }
     }
 
     @media print {
-      html {
+
+      html,
+      body {
         background: #fff;
       }
 
       body {
-        font-size: 12px;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
       }
 
       .toolbar {
-        display: none;
+        display: none !important;
       }
 
       .cv-page {
         width: auto;
-        min-height: auto;
+        min-height: 0;
+        height: 272mm;
         margin: 0;
         padding: 0;
         box-shadow: none;
-        page-break-after: always;
+        break-after: page;
       }
 
       .cv-page:last-child {
-        page-break-after: avoid;
+        break-after: auto;
       }
 
       .page-footer {
@@ -397,12 +517,12 @@
 </head>
 
 <body>
-  <aside class="toolbar" aria-label="Download and print CV">
-    <p>CV Nguyen Thi Thuy Duong · 2 pages A4 · English</p>
+  <aside class="toolbar" aria-label="Download and print the CV">
+    <p>CV Nguyen Thi Thuy Duong · 2 A4 pages</p>
     <div class="toolbar-actions">
-      <a class="download" href="./cv-thuyduong-en.pdf" download="NguyenThiThuyDuong_FrontendDeveloper_EN.pdf">Download
-        CV (PDF)</a>
-      <button type="button" id="print-cv">Print / Save PDF</button>
+      <a class="download" href="./cv-thuyduong-en.pdf" download="NguyenThiThuyDuong_SoftwareEngineer_EN.pdf">Download CV (PDF)</a>
+      <button type="button" id="print-cv">Print / Save as PDF</button>
+      <a href="./cv-thuyduong.html" hreflang="vi" lang="vi">Tiếng Việt</a>
     </div>
   </aside>
 
@@ -412,211 +532,155 @@
         <header class="cv-header">
           <div class="header-main">
             <h1>Nguyen Thi Thuy Duong</h1>
-            <p class="title-role">Frontend Developer – Web Applications</p>
+            <p class="title-role">Fullstack Software Engineer · Vue.js · React Native · PHP/Laravel</p>
             <div class="contact-info">
               <a href="tel:+84983688206">(+84) 983 688 206</a>
               <a href="mailto:duongthuynt97@gmail.com">duongthuynt97@gmail.com</a>
               <span>Hanoi, Vietnam</span>
+              <a href="https://thuyduongnt97.github.io/" target="_blank" rel="noopener noreferrer">thuyduongnt97.github.io</a>
+              <a href="https://github.com/thuyduongnt97" target="_blank" rel="noopener noreferrer">github.com/thuyduongnt97</a>
             </div>
-            <div class="contact-info" style="margin-top: 3px">
-              <a href="https://thuyduongnt97.github.io/" target="_blank"
-                rel="noopener noreferrer">thuyduongnt97.github.io</a>
-              <a href="https://github.com/thuyduongnt97" target="_blank"
-                rel="noopener noreferrer">github.com/thuyduongnt97</a>
-            </div>
-          </div>
-          <div class="header-qr">
-            <a href="https://thuyduongnt97.github.io/" target="_blank" rel="noopener noreferrer"
-              title="Scan to view online portfolio">
-              <img src="./link_profile.png" alt="QR Code to online portfolio" width="66" height="66">
-              <span>View Portfolio ↗</span>
-            </a>
           </div>
         </header>
 
         <section aria-labelledby="summary-heading">
-          <h2 id="summary-heading">Professional Summary</h2>
-          <p class="summary"><strong>Frontend Developer with 6+ years building high-traffic web applications at
-              VCCorp</strong> (since 2019).
-            Delivered <strong>responsive, performant UIs</strong> using Vue.js 2/3 and Svelte with
-            <strong>micro-frontend architecture</strong> — embeddable widgets across 40+ publisher sites.
-            Strong in <strong>RESTful API integration, real-time streaming, caching (Redis), and performance
-              optimization</strong> (60 FPS maps, lazy loading, Zero-CLS).
-            <strong>3× Outstanding Employee (2022, 2023, 2025).</strong>
-          </p>
+          <h2 id="summary-heading">Summary</h2>
+          <p class="summary">Fullstack Software Engineer with <strong>7+ years at VCCorp</strong>, building products end to end, from databases and APIs to
+            web and mobile interfaces. Built from scratch an A/B testing platform serving <strong>309 ad widgets across 40 news sites</strong>, cut
+            <strong>map data by 92%</strong> for two government portals, and shipped a <strong>React Native ShortLink
+            app</strong> in 3 weeks; main developer on Shortlink and A/B Testing, mentoring one teammate across both (task assignment, code review). Three-time Outstanding Employee (2022, 2023, 2025).</p>
         </section>
 
         <section aria-labelledby="skills-heading">
-          <h2 id="skills-heading">Technical Skills</h2>
-          <div class="skills-grid">
-            <div class="skill-item">
-              <h3>Frontend Frameworks <span>· 6+ yrs</span></h3>
-              <p>Vue.js 2/3, Composition API, Pinia/Vuex, Nuxt.js; Svelte; TypeScript, Vite, Webpack.
-                Component architecture, micro-frontend widgets with CSS/JS isolation.</p>
-            </div>
-            <div class="skill-item">
-              <h3>UI &amp; Performance <span>· 6+ yrs</span></h3>
-              <p>HTML5, CSS3/SCSS, JavaScript ES6+, Tailwind CSS; responsive PC/Mobile; Core Web Vitals (Zero-CLS);
-                lazy loading, preloading, caching (Redis); GSAP, ScrollTrigger animations.</p>
-            </div>
-            <div class="skill-item">
-              <h3>API &amp; Real-Time <span>· 5+ yrs</span></h3>
-              <p>RESTful APIs, streaming/polling (cursor-based real-time), Axios/Fetch;
-                JSON parsing &amp; multi-type block rendering; webhook/callback patterns; GraphQL (familiar).</p>
-            </div>
-            <div class="skill-item">
-              <h3>Backend &amp; Data <span>· 6+ yrs</span></h3>
-              <p>PHP/Laravel, MySQL schema design, Redis key-value contracts;
-                data visualization (Chart.js, ApexCharts); WebGIS (Leaflet.js, QGIS, GeoJSON optimization).</p>
-            </div>
-          </div>
+          <h2 id="skills-heading">Skills</h2>
+          <ul class="skills-list">
+            <li><strong>Frontend:</strong> Vue.js 3 (Composition API, Inertia.js, PrimeVue), React, TypeScript, Svelte, JavaScript ES6+, HTML5, CSS3/SCSS, Tailwind CSS, GSAP ScrollTrigger</li>
+            <li><strong>Mobile:</strong> React Native, Expo (Expo Router, EAS Build), TanStack Query, Expo SecureStore, Deep Linking, Android</li>
+            <li><strong>Backend:</strong> PHP, Laravel (7–13), RESTful API, MySQL, Redis, Queue/Job, CodeIgniter</li>
+            <li><strong>Security &amp; Quality:</strong> OAuth 2.0 + PKCE, SSO, SSRF/IDOR remediation, PHPUnit, ESLint, Prettier</li>
+            <li><strong>Data &amp; Maps:</strong> QGIS, GeoJSON, Leaflet.js, Marker Clustering, MapSVG, ApexCharts, Chart.js</li>
+            <li><strong>Tools &amp; Teamwork:</strong> Git, Docker, Vite, Webpack, Linux, AI coding (Claude Code, Codex, Antigravity); mentoring, technical estimation, handover and UAT documentation</li>
+          </ul>
         </section>
 
         <section aria-labelledby="experience-heading">
-          <h2 id="experience-heading">Work Experience</h2>
+          <h2 id="experience-heading">Experience</h2>
           <div class="exp-header">
-            <h3 class="company">VCCorp Joint Stock Company</h3>
-            <span class="period">2019 – Present (6+ yrs) · Hanoi</span>
+            <h3 class="company">VCCorp JSC · Hanoi</h3>
+            <span class="period">2019 – Present</span>
           </div>
-          <p class="role">Frontend Developer / Fullstack Software Engineer</p>
+          <p class="role">Fullstack Software Engineer</p>
 
           <div class="project">
-            <h3>01. Self-Service A/B Testing &amp; Recommendation Platform <span class="project-period">· 2023 –
-                2024</span></h3>
-            <p class="tech-stack">Vue 3 · Inertia.js · Laravel 8 · ApexCharts · Macro Engine · TOTP CDN · REST API</p>
+            <h3>Dynamic QR &amp; Shortlink Platform (short.bizfly.vn): Web + Mobile <span class="project-period">· 2019 – Present</span></h3>
+            <p class="tech-stack">Laravel · MySQL · Redis · Queue · React Native · Expo · TypeScript · OAuth 2.0/PKCE</p>
             <ul>
-              <li>Built a <strong>self-service recommendation platform</strong> (Vue 3 + Inertia.js + Laravel 8) with a
-                <strong>Macro Engine</strong> compiling templates into JS bundles pushed to CDN via <strong>TOTP
-                  auth</strong> — powering <strong>309 widgets across 40 sites &amp; apps</strong>.
-              </li>
-              <li>Developed <strong>multi-step wizard UI</strong> for traffic splitting and <strong>A/B testing
-                  dashboard with statistical significance tracking</strong> (ApexCharts); designed <strong>resilient API
-                  integration</strong> with backoff retry and Telegram alerting.</li>
+              <li>Owned the <strong>ShortLink Mobile app in React Native + TypeScript</strong> end to end in 3 weeks (12/2026), using AI coding tools to move faster: click-chart dashboard, link management, QR link creation, campaign reports; Android APK (EAS build) in internal acceptance testing.</li>
+              <li>Built the <strong>Laravel Mobile API</strong> and Bizfly SSO sign-in with <strong>OAuth 2.0 + PKCE (S256)</strong>; expiring tokens kept in SecureStore; accepts links shared from other apps; caching and retries with TanStack Query.</li>
+              <li><strong>Main developer</strong>; rewrote the system on a newer Laravel (2022): MySQL schema, admin CMS, and <strong>Redis</strong> key sync for the redirect service; destinations change without reprinting QR codes.</li>
+              <li><strong>VirusTotal</strong> malware scanning through a queue (Redis rate limiting, retry on HTTP 429, periodic rescans); analytics for <strong>2M+ clicks per account</strong> by location, device and source.</li>
+              <li>Fixed <strong>two pentest rounds</strong> (10 and 12/2026): blocked SSRF (DNS/IP checks, per-hop redirect validation), patched IDOR with policies, added PHPUnit security tests.</li>
             </ul>
+            <p class="samples">Product: <a href="https://short.bizfly.vn/" target="_blank" rel="noopener noreferrer">short.bizfly.vn</a></p>
           </div>
 
           <div class="project">
-            <h3>02. Dynamic QR / Shortlink CMS &amp; Analytics Dashboard <span class="project-period">· 2019 – Present</span>
-            </h3>
-            <p class="tech-stack">Vue.js · Laravel · MySQL · Redis Key Sync · VirusTotal API · REST API · Chart.js</p>
+            <h3>Self-Service Recommendation &amp; A/B Testing Platform <span class="project-period">· 07/2023 – Present</span></h3>
+            <p class="tech-stack">Laravel 8 · Vue 3 · Inertia.js · PrimeVue · ApexCharts</p>
             <ul>
-              <li>Built the <strong>admin CMS (Vue.js/Laravel)</strong>, <strong>MySQL schema</strong>, and real-time <strong>Redis key-value sync</strong> for Dynamic QR &amp; Shortlink (enabling the redirect service to read directly from Redis at <strong>25–60 ms</strong>).</li>
-              <li>Built <strong>Analytics Dashboard</strong> (REST API → Chart.js) visualizing <strong>2M+ clicks per account</strong>; integrated
-                <strong>VirusTotal API</strong> for URL scanning; maintained &amp; patched <strong>AdServing,
-                  TagManager, Adsponsor</strong>.
-              </li>
+              <li><strong>Built from scratch as main developer.</strong> The CMS generates per-placement JS from templates and pushes it straight to a TOTP-protected CDN, now serving <strong>309 widgets across 40 news sites</strong> (PC, mobile, app).</li>
+              <li>Multi-phase A/B experiment wizard (traffic split by ratio) and a dashboard of BigData's statistical results (FDR 0.05); per-site permissions; API calls with backoff retry and de-duplicated Telegram alerts.</li>
             </ul>
           </div>
-
-          <div class="project">
-            <h3>03. Micro-Frontend Widgets &amp; Campaign Landing Pages <span class="project-period">· 2022 –
-                Present</span></h3>
-            <p class="tech-stack">Svelte · Vue.js · DOM Injection · CSS/JS Isolation · Zero-CLS · GSAP · Responsive</p>
-            <ul>
-              <li>Architected <strong>micro-frontend widget system</strong> (Svelte/Vue.js) featuring DOM Injection,
-                CSS/JS isolation, and <strong>Zero-CLS</strong>. Successfully deployed on <strong>Kenh14, Soha</strong>;
-                owned <strong>campaign landing pages</strong> with <strong>GSAP ScrollTrigger</strong> and
-                scrollytelling Emagazines for CafeF.</li>
-            </ul>
-          </div>
-
         </section>
       </div>
-      <footer class="page-footer"><span>Nguyen Thi Thuy Duong · Frontend Developer</span><span>01 / 02</span></footer>
+      <footer class="page-footer"><span>Nguyen Thi Thuy Duong · Fullstack Software Engineer</span><span>01 / 02</span></footer>
     </article>
 
     <article class="cv-page cv-page--continued" aria-label="Page 2">
       <div class="page-content">
-        <header class="continuation-header"><strong>Nguyen Thi Thuy Duong</strong><span>Frontend Developer · Experience
-            &amp; Education</span></header>
+        <header class="continuation-header"><strong>Nguyen Thi Thuy Duong</strong><span>Fullstack Software Engineer · Experience &amp; Education</span></header>
         <section aria-labelledby="continued-heading">
-          <h2 id="continued-heading">Work Experience · continued</h2>
+          <h2 id="continued-heading">Experience · continued</h2>
           <div class="exp-header">
-            <h3 class="company">VCCorp Joint Stock Company</h3>
+            <h3 class="company">VCCorp JSC</h3>
             <span class="period">2019 – Present</span>
           </div>
 
           <div class="project">
-            <h3>04. WebGIS Interactive Maps for Government Portals <span class="project-period">· 2021 – Present</span>
-            </h3>
-            <p class="tech-stack">Vue.js · QGIS · GeoJSON · Leaflet.js · Canvas Renderer · Marker Clustering</p>
+            <h3>Campaign Ad Boxes (Svelte) <span class="project-period">· 06/2026 – Present</span></h3>
+            <p class="tech-stack">Svelte · JavaScript · Responsive · CSS Animation</p>
             <ul>
-              <li>Optimized spatial data for <strong>02 Government Portals</strong>: <strong>QGIS Geometry
-                  Simplification</strong> cut <strong>GeoJSON by 91% (33 MB → 3 MB)</strong>; <strong>Leaflet Canvas +
-                  Marker Clustering</strong> achieved <strong>60 FPS</strong> on mobile. Built 02 interactive editorial
-                maps for Giao Thong News with separate PC/mobile experiences.</li>
+              <li>Built <strong>30+ interactive ad boxes</strong> for Long Châu, TH, VPBank, English1, Revive and Hồng Ngọc Hospital: sticky bars, quizzes, combos, info slides, before/after; each in PC and mobile versions.</li>
+              <li>Added HTML banner export for the carousel format in the ad management tool (Svelte + PHP).</li>
             </ul>
+            <p class="samples">Sample: <a href="https://soha.vn/lich-thi-dau-asiad-ngay-20-9-the-thao-viet-nam-mo-hang-huy-chuong-198260920081317925.htm" target="_blank" rel="noopener noreferrer">Soha · Revive box (ASIAD)</a></p>
           </div>
 
           <div class="project">
-            <h3>05. AI Chatbot Integration &amp; Real-Time Streaming UI <span class="project-period">· 2026</span></h3>
-            <p class="tech-stack">Vue 3 · Streaming Poll API · JSON Block Rendering · Markdown Parser · Lead Pipeline
+            <h3>Campaign CMS &amp; Microsites <span class="project-period">· 03/2026 – Present</span></h3>
+            <p class="tech-stack">Laravel 10–13 · Vue 3 / Vuetify · React 19 · BizFly S3</p>
+            <ul>
+              <li>Built the <strong>Athena CMS</strong> from scratch (Laravel 13 + React 19): on-page landing editor (click to edit, drag to reorder), images stored on BizFly S3.</li>
+              <li>Rewrote the <strong>Diana microsite CMS</strong> (live since 2024): 36 admin screens, preview before saving, step-by-step guides, forced first-login password change, activity log.</li>
+              <li>Built an <strong>employee recognition app</strong> from scratch (Laravel 12 + Vue 3): OTP, photo capture sent to a face recognition API, a self-updating TV screen, share cards.</li>
+            </ul>
+            <p class="samples">Samples:
+              <a href="https://athenacm.vn/" target="_blank" rel="noopener noreferrer">Athena</a><span class="separator">/</span><a href="https://diana-lacongaithattuyet.com/" target="_blank" rel="noopener noreferrer">Diana</a>
             </p>
-            <ul>
-              <li>Integrated <strong>AI Sponsorship Chatbot</strong> for <strong>adsponsor.vn</strong>: conversational
-                UI (Vue 3), <strong>cursor-based streaming poll</strong> from AI Service, parsed JSON into multi-type UI
-                blocks, custom-built Markdown renderer, offline fallback, and Lead capture.</li>
-            </ul>
           </div>
 
           <div class="project">
-            <h3>Supporting Work</h3>
+            <h3>WebGIS Maps for Government Portals &amp; Giao Thong Newspaper <span class="project-period">· 2023 – Present</span></h3>
+            <p class="tech-stack">Vue 3 · Laravel 12 · QGIS · GeoJSON · Leaflet.js · MapSVG</p>
             <ul>
-              <li>Camera &amp; <strong>Face Recognition API</strong> for employee events; <strong>Ads Demo
-                  Simulator</strong> (ad preview on PC/Mobile); security patching for AdServing, TagManager, Adsponsor.
-              </li>
-              <li>Applied <strong>AI-assisted workflows</strong> (Codex, Antigravity, Gemini) since 08/2025 to
-                accelerate development and automate data preprocessing.</li>
+              <li>Main developer of the maps for <strong>two government portals</strong>: disaster warning &amp; rescue (Laravel 12 + Vue 3, 12/2025) and Hanoi food safety (embeddable Vue 3 widget, 04/2026).</li>
+              <li><strong>Cut GeoJSON size by 92%</strong> (33 MB → 2.5 MB; 1.3M → 83K vertices) with QGIS; ward boundaries load per province on zoom; marker clustering groups thousands of points.</li>
+              <li>Built two interactive map features for Giao Thong newspaper with MapSVG: 22 North–South expressway projects (08/2023) and 12 road tunnels (2024).</li>
+            </ul>
+            <p class="samples">Samples:
+              <a href="https://antoanthucpham.hanoi.gov.vn" target="_blank" rel="noopener noreferrer">Hanoi Food Safety</a><span class="separator">/</span><a href="https://thuyduongnt97.github.io/interactives/cao-toc-bac-nam/index.html" target="_blank" rel="noopener noreferrer">North–South Expressway</a><span class="separator">/</span><a href="https://thuyduongnt97.github.io/interactives/ham-giao-thong/index.html" target="_blank" rel="noopener noreferrer">Road Tunnels</a>
+            </p>
+          </div>
+
+          <div class="project">
+            <h3>Campaign Landing Pages &amp; CafeF Emagazines <span class="project-period">· 2022 – Present</span></h3>
+            <p class="tech-stack">HTML5 · SCSS · JavaScript · GSAP ScrollTrigger</p>
+            <ul>
+              <li>Technical owner of campaign landing pages since 08/2025 (estimation, development, maintenance): OMO "Gieo triệu mầm xanh", Athena.</li>
+              <li>Built scroll-driven storytelling for CafeF's real estate and technology Emagazine series; optimized images for mobile devices.</li>
+            </ul>
+            <p class="samples">Samples:
+              <a href="https://omogieotrieumamxanh.vn/" target="_blank" rel="noopener noreferrer">OMO — Gieo triệu mầm xanh</a><span class="separator">/</span><a href="https://athenacm.vn/" target="_blank" rel="noopener noreferrer">Athena</a>
+            </p>
+          </div>
+
+          <div class="project">
+            <h3>Other work</h3>
+            <ul>
+              <li><strong>AI sponsorship chatbot</strong> for adsponsor.vn (Vue 3: AI API polling, offline fallback, lead capture); AdServing, Tag Manager: new features (link tracking, reports, tag API) and security fixes; PC/mobile ad preview simulator.</li>
             </ul>
           </div>
 
           <div class="school">
             <div class="exp-header">
-              <h3 class="company">Hanoi Open University (Early Career)</h3>
+              <h3 class="company">Hanoi Open University</h3>
               <span class="period">09/2018 – 05/2019</span>
             </div>
-            <p class="role">PHP Developer · Software Development &amp; Technology Transfer Division</p>
+            <p class="role">PHP Developer</p>
             <ul>
-              <li>Developed enrollment, document verification, tuition payment, and admissions reporting modules using
-                <strong>PHP CodeIgniter, MySQL</strong>.
-              </li>
-              <li>Built student management, scheduling, and grading subsystems for continuing education programs using
-                <strong>Laravel</strong>.
-              </li>
+              <li>Admissions, records, degree verification and tuition modules (<strong>PHP CodeIgniter, MySQL</strong>); student, schedule and grade management (<strong>Laravel</strong>).</li>
             </ul>
           </div>
         </section>
 
         <section class="education" aria-labelledby="education-heading">
-          <h2 id="education-heading">Education</h2>
+          <h2 id="education-heading">Education &amp; Awards</h2>
           <div class="exp-header">
-            <h3 class="company">Hanoi Open University</h3><span class="period">2015 – 2019</span>
+            <h3 class="company">B.Eng. in Software Engineering · Hanoi Open University</h3><span class="period">2015 – 2019</span>
           </div>
-          <p>B.Eng. in Software Engineering · Faculty of Information Technology.</p>
-          <p>Member of the Open Source Club.</p>
-        </section>
-
-        <section aria-labelledby="awards-heading">
-          <h2 id="awards-heading">Recognition &amp; Awards</h2>
-          <ul class="awards">
-            <li><strong>Outstanding Employee at VCCorp — 2022, 2023, 2025.</strong></li>
-            <li><strong>3rd Prize, Scientific Research — 05/2019, Hanoi Open University.</strong> Thesis: Exploring R
-              software and K-Means clustering algorithm applications.</li>
-          </ul>
-        </section>
-
-        <section aria-labelledby="why-heading">
-          <h2 id="why-heading">Why This Role</h2>
-          <p class="summary">My 6+ years of building <strong>high-traffic, production-grade web applications</strong>
-            with modern JavaScript frameworks,
-            <strong>micro-frontend architecture</strong>, and <strong>RESTful API integration</strong> align well with
-            Thakral One's need for a
-            Frontend Developer to deliver <strong>responsive, performant financial web interfaces</strong>. I am eager
-            to apply my experience in
-            <strong>component-driven design, caching &amp; performance optimization, cross-functional
-              collaboration</strong>,
-            and <strong>real-time data rendering</strong> to digital financial solutions.
-          </p>
+          <p>Third Prize, university student research award (05/2019): K-Means clustering in R.</p>
+          <p><strong>VCCorp Outstanding Employee: 2022, 2023, 2025.</strong></p>
         </section>
       </div>
       <footer class="page-footer"><a href="https://thuyduongnt97.github.io/" target="_blank"

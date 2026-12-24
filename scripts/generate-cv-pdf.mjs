@@ -5,8 +5,11 @@ import { basename, join, resolve, sep } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
-const htmlPath = join(root, 'public', 'cv-thuyduong.html')
-const pdfPath = join(root, 'public', 'cv-thuyduong.pdf')
+// node scripts/generate-cv-pdf.mjs [vi|en]: vi is the default; en builds the English CV.
+const lang = process.argv[2] === 'en' ? 'en' : 'vi'
+const baseName = lang === 'en' ? 'cv-thuyduong-en' : 'cv-thuyduong'
+const htmlPath = join(root, 'public', `${baseName}.html`)
+const pdfPath = join(root, 'public', `${baseName}.pdf`)
 const pause = ms => new Promise(done => setTimeout(done, ms))
 const candidates = [
   process.env.CV_BROWSER,
@@ -100,20 +103,33 @@ try {
   const pageCount = (pdf.toString('latin1').match(/\/Type\s*\/Page\b/g) ?? []).length
   if (pageCount !== 2) throw new Error(`Expected two PDF pages; received ${pageCount}. Adjust the HTML print layout.`)
   writeFileSync(pdfPath, pdf)
-  const legacyPdfPath = join(root, 'public', 'NguyenThiThuyDuong_SoftwareEngineer.pdf')
-  writeFileSync(legacyPdfPath, pdf)
-  console.log(`Created public/cv-thuyduong.pdf: ${pageCount} A4 pages, ${Math.round(pdf.length / 1024)} KB (also synced NguyenThiThuyDuong_SoftwareEngineer.pdf).`)
+  const size = `${pageCount} A4 pages, ${Math.round(pdf.length / 1024)} KB`
+  if (lang === 'vi') {
+    writeFileSync(join(root, 'public', 'NguyenThiThuyDuong_SoftwareEngineer.pdf'), pdf)
+    console.log(`Created public/${baseName}.pdf: ${size} (also synced NguyenThiThuyDuong_SoftwareEngineer.pdf).`)
+  } else {
+    console.log(`Created public/${baseName}.pdf: ${size}.`)
+  }
 } finally {
   if (socket?.readyState === WebSocket.OPEN) await send('Browser.close').catch(() => {})
   socket?.close()
   if (browser.exitCode === null) {
     await Promise.race([exited, pause(2000)])
-    if (browser.exitCode === null) browser.kill()
+    if (browser.exitCode === null) {
+      // On Windows, kill() only stops the parent process; child processes keep the profile folder locked.
+      if (process.platform === 'win32') spawn('taskkill', ['/pid', String(browser.pid), '/T', '/F'], { windowsHide: true })
+      else browser.kill()
+    }
     await Promise.race([exited, pause(2000)])
   }
   // Only remove the unique browser profile created by this script inside the OS temp directory.
   const target = resolve(profilePath)
   if (target.startsWith(tempRoot + sep) && basename(target).startsWith('portfolio-cv-')) {
-    rmSync(target, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 })
+    try {
+      rmSync(target, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 })
+    } catch (error) {
+      // A leftover temp profile must not hide the real result of the run.
+      console.warn(`Could not remove temporary browser profile ${target}: ${error.code ?? error.message}`)
+    }
   }
 }

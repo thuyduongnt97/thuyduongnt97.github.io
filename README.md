@@ -1,96 +1,64 @@
-# 🌐 Trang Profile Cá Nhân - Thuỳ Dương
+# Trang profile cá nhân · Nguyễn Thị Thùy Dương
 
-Website cá nhân xây dựng bằng **Vue 3 + Vite**, deploy tự động lên **GitHub Pages**.
+Website cá nhân xây bằng **Vue 3 + Vite**, tự deploy lên **GitHub Pages** khi push lên `main`.
 
-🔗 **Xem trực tiếp:** [https://thuyduongnt97.github.io](https://thuyduongnt97.github.io)
+🔗 [https://thuyduongnt97.github.io](https://thuyduongnt97.github.io)
 
----
-
-## 🚀 Chạy local
+## Chạy local
 
 ```bash
 npm install
 npm run dev       # http://localhost:5173
 npm run build     # build production → dist/
 npm run preview   # xem thử bản build
+npm test          # kiểm tra nội dung trang khớp CV
+npm run cv:pdf    # xuất 2 bản PDF (mỗi bản 2 trang A4): cv-thuyduong.pdf và cv-thuyduong-en.pdf
+npm run og:image  # xuất public/og-image.png (1200×630) từ scripts/og-image.html
 ```
 
-Yêu cầu Node.js 20.19+ thuộc nhánh 20, hoặc 22.12+ (khuyến nghị Node 22 LTS).
+Cần Node.js 22 LTS. Hai lệnh `cv:pdf` và `og:image` cần Edge hoặc Chrome (hoặc đặt biến `CV_BROWSER`).
 
-## ✏️ Cập nhật nội dung
+## Cập nhật nội dung
 
-Nội dung hồ sơ, kỹ năng và kinh nghiệm nằm trong [`src/data/`](src/data). Mọi dự án và link sản phẩm được lưu trong `Experience.projects` tại [`src/data/experiences.js`](src/data/experiences.js). Nhãn giao diện và bố cục nằm trong component.
+CV gốc là [`public/cv-thuyduong.html`](public/cv-thuyduong.html), bản tiếng Anh cùng nội dung là [`public/cv-thuyduong-en.html`](public/cv-thuyduong-en.html). Toàn bộ nội dung trang profile nằm trong một file: [`src/data/cv.js`](src/data/cv.js). Mọi chuỗi hiển thị có dạng `{ vi, en }`.
 
-| File | Nội dung |
+| Export | Nội dung |
 |---|---|
-| `profile.js` | Tên, email, LinkedIn, GitHub, chức danh, số năm kinh nghiệm, địa điểm, số liệu, giới thiệu, học vấn, hoạt động cộng đồng và SEO |
-| `recognition.js` | Danh hiệu Nhân viên Xuất sắc và giải nghiên cứu khoa học |
-| `skills.js` | Sáu nhóm công nghệ trong Bento Grid: frontend, UI/animation, bản đồ, backend, dữ liệu và công cụ |
-| `experiences.js` | Các giai đoạn làm việc/nghiên cứu, dự án thuộc từng giai đoạn, dấu mốc dùng agent và link demo/landing page |
-| `projectScreenshots.js` | Danh sách ảnh chụp màn hình thực tế theo ID dự án; mỗi ảnh gồm `src`, `label`, `alt` |
+| `person` | Tên, chức danh, liên hệ, link CV, tiêu đề và tóm tắt ở Hero |
+| `stats` | Dải số liệu (số để chạy hiệu ứng đếm, tiền tố/hậu tố, nhãn) |
+| `projects` | 6 case study: thời gian, vai trò, số liệu chính, gạch đầu dòng, stack, link, hình minh họa |
+| `otherProjects` | Các dự án nhỏ |
+| `timeline` | Mốc hành trình, **mới nhất trước** (`kind`: `ship`, `role`, `award`) |
+| `skills`, `workStyle`, `education`, `awards` | Kỹ năng, cách làm việc, học vấn, giải thưởng |
+| `seo` | Title, meta description, Open Graph, JSON-LD (chèn khi build qua `vite.config.js`) |
 
-Hợp đồng dữ liệu được mô tả bằng JSDoc trong [`src/types/portfolio.js`](src/types/portfolio.js), dùng với JavaScript hiện tại:
+Khi sửa CV:
 
-- `Experience`: `id`, `company`, `companyId`, `role`, `period`, `location`, `summary`, `kind`, `projects`; có thể thêm `agentMilestone`.
-- `Project`: `id`, `name`, `role`, `description`, `achievements`, `techStack`, `isHighlight`. Các trường tùy chọn gồm `demoUrl`, `githubUrl`, `period`, `delivery`, `links`, `details`, `icon`, `status`. Để `achievements`/`techStack` là `[]` khi chưa có thông tin xác nhận.
-- `Project.links` chứa nhiều sản phẩm với `id`, `label`, `url`, `kind` (`demo`, `site` hoặc `github`); có thể thêm `category`, `description`, `techStack`, `desktopUrl`, `mobileUrl`.
+1. Sửa `public/cv-thuyduong.html` và `public/cv-thuyduong-en.html`, chạy `npm run cv:pdf`. Script báo lỗi nếu bản nào tràn khỏi 2 trang A4.
+2. Sửa `src/data/cv.js` cho khớp. Mỗi dự án có `cvFacts`: các con số và cụm từ phải xuất hiện nguyên văn trong CV.
+3. Chạy `npm test`. Test báo lỗi nếu số liệu trên trang không còn trong CV, thiếu bản dịch, thiếu ảnh, hoặc timeline sai thứ tự.
+4. Nếu số liệu nổi bật thay đổi, sửa `scripts/og-image.html` rồi chạy `npm run og:image`.
 
-Các lưu ý khi cập nhật:
+### Hình minh họa dự án
 
-- Portfolio định vị Fullstack Software Engineer. Menu dự án và các thẻ chính lấy thứ tự từ `deliverableGroups`: AdTech → Web App/Template → WebGIS → Core Box → Emagazine/Landing Page. Mặc định mở nhóm AdTech; menu chọn từng nhóm riêng, thẻ kỹ năng lọc theo danh mục và “Tất cả” khôi phục đầy đủ dự án.
-- Timeline lấy các nhóm từ `careerTimeline`: VCCorp (2019 – Hiện tại) là một mốc công ty, với các giai đoạn dự án lồng bên dưới; học vấn/công việc tại Đại học Mở là mốc riêng. `careerMilestones` giữ dữ liệu từng giai đoạn và ID để tham chiếu.
+`visual` của mỗi dự án:
 
-- Để bổ sung ảnh sản phẩm: đặt file trong `public/images/screen/`, thêm `{ src: 'images/screen/ten-anh.png', label: 'Tên giao diện', alt: 'Mô tả ảnh' }` vào mảng dự án tương ứng trong `src/data/projectScreenshots.js`. Khi thêm ảnh cho dự án chưa có, tạo mảng theo ID và thêm `screenshots: projectScreenshots['id-du-an']` vào dự án trong `experiences.js`. Website tự hiển thị thumbnail và hỗ trợ bấm phóng to, chuyển ảnh, đóng bằng Escape. Thay ảnh cùng tên sẽ cập nhật giao diện sau khi build lại.
+- `phone`: ảnh dashboard web kèm huy hiệu app mobile (Shortlink).
+- `screens`: ảnh chụp thật xếp chồng, bấm để phóng to. Đặt ảnh trong `public/images/screen/` rồi thêm vào `screens`.
+- `ab`, `boxes`: sơ đồ minh họa vẽ bằng CSS cho dự án chưa có ảnh công khai. Không ghi số liệu giả trong sơ đồ.
 
-- Email / LinkedIn để trống (`''`) thì nút tương ứng tự ẩn.
-- Sửa `profile.title`, `experienceYears`, `since`, `city`, `country` và `countryCode` để cập nhật thông tin dùng chung. Chức danh, số năm và địa điểm trong giao diện được lấy từ đây.
-- `profile.heroTitle` là tiêu đề chuyên môn riêng của Hero; `profile.title` vẫn là chức danh dùng cho kinh nghiệm. Sửa `profile.availability` để cập nhật badge trạng thái, hoặc để trống để ẩn. Trang mặc định dùng giao diện sáng và giữ lựa chọn sáng/tối đã lưu của người xem.
-- `profile.websiteUrl` là URL website public. `seo` cấu hình tiêu đề, mô tả và chủ đề; Vite sinh title/meta/canonical/Open Graph/JSON-LD từ dữ liệu này ở cả dev và build. Sau khi sửa dữ liệu, dev server có thể khởi động lại để cập nhật metadata; chạy build lại trước khi deploy.
-- File CV nằm ở `public/NguyenThiThuyDuong_SoftwareEngineer.pdf` (thay file để cập nhật CV).
-- Luồng trang: giới thiệu và thành tựu (Hero) → kỹ năng (Bento Grid) → kinh nghiệm với các dự án con → học vấn & cộng đồng → liên hệ/footer. CTA “Xem Kinh nghiệm & Dự án” ở Hero cuộn đến `#experience`; điều hướng giữ các mốc Giới thiệu, Kỹ năng, Kinh nghiệm và Liên hệ. Các sản phẩm công khai nằm ngay trong dự án tương ứng.
-- Dải số liệu hiện tạm ẩn trong `src/App.vue`; vẫn giữ `MetricsStrip.vue` và `profile.stats` để có thể khôi phục bằng cách thêm lại import và component. Dữ liệu gồm số năm kinh nghiệm, số năm nhận danh hiệu, số mảng sản phẩm và số demo interactive; chỉ cập nhật số liệu khi đã xác nhận.
-- Bento Grid hiển thị toàn bộ từ khóa của `skills`, giữ các ghi chú mức độ như “cơ bản” và “nền tảng”. Card dự án hiển thị nhãn “Tiêu biểu” theo `isHighlight`, vai trò dưới tên và các link demo/website/repo ở góc phải header. Kết quả dùng dấu ✓, nền slate nhạt và đường nhấn trái; badge công nghệ nằm cuối card dưới đường phân cách. Trên mobile, nhóm link tự xuống hàng để tiêu đề dễ đọc.
-- Mảng `experiences` có năm nhóm: làm việc từ `08/2025 — Hiện tại`, làm việc `2019 — Trước 08/2025`, công việc xuyên suốt (Emagazine), nghiên cứu/chuyển giao `09/2018 — 05/2019`, hỗ trợ tuyển sinh `07/2016 — 09/2018`. Các giai đoạn có ngày được xếp mới trước; nhóm xuyên suốt không được gán thêm ngày hoặc giai đoạn agent.
-- Dấu mốc bắt đầu dùng agent là `08/2025`. `delivery` dùng `before-ai`, `with-agents` hoặc `ongoing`; nhãn “Bản gốc trước AI/agent” nói về phiên bản gốc, kể cả khi demo hiện tại đã được sửa hoặc nâng cấp sau đó. Chỉ điền `period` của dự án khi thời gian đã được xác nhận.
-- Mốc dự án đã xác nhận: vận hành quảng cáo `2019 — 2020`, Shortlink/Ads Demo `2020 — 2023`, Recommendation/A/B Testing `2024`, tiếp nhận microsite `08/2025`.
-- Trên desktop rộng hơn `1024px`, phần kinh nghiệm dùng `StickyTimeline`: cột giai đoạn chiếm khoảng một phần ba và giữ vị trí khi cuộn, cột dự án chiếm khoảng hai phần ba (tỷ lệ `1fr / 2fr`, khoảng cách `2rem`). Tablet/mobile hiển thị một cột theo thứ tự nguồn, khoảng cách `1rem`. Mốc bắt đầu dùng agent trình bày bằng icon và dòng chữ, không có khung riêng.
-- `splitExperienceProjects` hiển thị toàn bộ dự án có `isHighlight === true`; nếu một kinh nghiệm không có dự án nổi bật, hiển thị ba dự án đầu hoặc toàn bộ nếu ít hơn ba. Các dự án còn lại giữ thứ tự nguồn trong mục mở rộng riêng của từng `Experience`. Hiện mỗi giai đoạn làm việc có ba dự án nổi bật, nhóm nghiên cứu có hai và nhóm xuyên suốt có một.
-- Nút “Xem thêm” cho biết số dự án còn lại và công ty của kinh nghiệm đó; “Thu gọn” đóng phần mở rộng. Link `#project-<id>` tự mở nhóm chứa dự án đang ẩn trước khi cuộn đến dự án. Giữ `id` ổn định; dùng `details` để bổ sung luồng sử dụng/triển khai mà vẫn giữ card gọn.
-- Card dự án và Bento dùng `v-spotlight` với lớp phủ `.card-spotlight` không nhận sự kiện chuột: radial gradient bán kính `350px`, indigo opacity `0.08`, hiện/ẩn trong `300ms`. Vị trí được cập nhật qua `requestAnimationFrame` và dịch chuyển texture gradient bằng `transform`; không có listener chuột trùng hoặc vòng lặp khi chuột đứng yên/cuộn trang. Hiệu ứng chỉ bật với chuột chính xác và tắt khi người xem chọn giảm chuyển động. Card chuyển tiếp `300ms` với bóng indigo nhẹ; tag công nghệ đổi màu trong `150ms`, icon link nhích lên phải trong `200ms` khi hover card, mũi tên “Xem thêm” xoay trong `300ms`. Mở/thu gọn dự án dùng animation chiều cao `280ms`, cập nhật đích nếu layout đổi trong lúc mở.
-- Demo và landing page nằm trong các dự án `maps` và `landing-pages`. `getProjectLinks` tại `src/utils/portfolio.js` gộp `links`, `demoUrl`, `githubUrl` và tránh lặp URL chính; `resolveProjectUrl` ghép URL nội bộ với `import.meta.env.BASE_URL`. Demo mở trong tab riêng, dùng trang `index.html` tự chọn PC / Mobile theo thiết bị.
-- Mỗi demo HTML/CSS/JS nằm trong `public/interactives/<ten-demo>/`, có `index.html` và tài nguyên đi kèm. Thêm dự án vào `projects` của giai đoạn phù hợp trong `src/data/experiences.js`, hoặc thêm link vào dự án sẵn có. URL nội bộ ghi `interactives/<ten-demo>/index.html`; xem [hướng dẫn chi tiết](docs/interactives.md). Có thể thêm `?view=desktop` hoặc `?view=mobile` vào URL demo để chủ động xem một phiên bản.
-- Bản nháp CV tham khảo nằm trong `docs/`, không được copy vào website khi build. Chỉ đặt tài nguyên cần publish vào `public/`.
-- Nội dung website được biên tập từ hồ sơ tham khảo trong `docs/gemini-code-1791192343855.md` và thông tin chủ hồ sơ bổ sung. Tên công ty hiện tại là VCcorp, đã được chủ hồ sơ cung cấp. Một số landing page/demo tiêu biểu được chọn lọc để chia sẻ công khai và tôn trọng bảo mật công ty.
+Mockup điện thoại ở Hero (`src/components/site/PhoneMockup.vue`) theo màu và tab của app ShortLink Mobile thật, nhưng không hiển thị số liệu.
 
-Kiểm tra dữ liệu, URL và vòng đời hiệu ứng spotlight bằng:
+## Cấu trúc
 
-```bash
-node --test --test-isolation=none tests/portfolio.test.js tests/spotlight.test.js
+```text
+src/
+├── App.vue                     # Thứ tự các section
+├── data/cv.js                  # Nội dung (nguồn duy nhất)
+├── components/site/            # Nav, Hero, Stats, Projects, Journey, Skills, About, Contact, Lightbox
+├── composables/                # useLocale (VI/EN), useTheme (sáng/tối), useCountUp, useLightbox, reveal
+└── assets/style.css            # Design token và style dùng chung
+tests/cv-sync.test.js           # Kiểm tra trang khớp CV
 ```
 
-## 🗂️ Cấu trúc
-
-```
-├── index.html              # Entry + fonts / theme
-├── vite.config.js          # Vue + sinh SEO / JSON-LD từ dữ liệu hồ sơ
-├── docs/                   # Bản nháp CV tham khảo, không publish cùng website
-├── public/                 # Tài nguyên tĩnh (favicon, CV PDF, interactives/)
-├── src/
-│   ├── main.js             # Khởi tạo app, đăng ký directives
-│   ├── App.vue             # Ghép các section
-│   ├── assets/style.css    # Design tokens + style dùng chung
-│   ├── components/         # Section & thành phần UI (art/ = hình minh hoạ SVG)
-│   ├── composables/        # useTheme, useScroll, useScrollSpy, useTyped, useInView
-│   ├── directives/         # v-reveal, v-spotlight, v-tilt
-│   ├── data/               # Hồ sơ, kỹ năng và experiences.js chứa dự án
-│   ├── types/portfolio.js  # Hợp đồng Experience / Project bằng JSDoc
-│   └── utils/portfolio.js  # Chuẩn hóa link và nhãn giai đoạn dự án
-├── tests/                 # Kiểm tra dữ liệu, URL và spotlight bằng Node.js
-└── .github/workflows/deploy.yml
-```
-
-## 📦 Deploy
-
-Mỗi lần push lên nhánh `main`, GitHub Actions sẽ tự build và publish.
-
-> Lần đầu cần bật: **Settings → Pages → Build and deployment → Source: _GitHub Actions_**.
+Giao diện mặc định tối, nhớ lựa chọn sáng/tối và VI/EN của người xem trong `localStorage`. Hiệu ứng chuyển động tắt khi người xem bật "giảm chuyển động".
