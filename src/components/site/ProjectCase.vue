@@ -180,6 +180,25 @@ const number = computed(() => String(props.index + 1).padStart(2, '0'))
   text-decoration: underline;
 }
 
+/* Màn cảm ứng: nới vùng bấm lên ~40px mà không đổi bố cục nhìn thấy. */
+@media (pointer: coarse) {
+  .case__more {
+    min-height: 40px;
+    margin-top: 2px;
+  }
+
+  .case__links {
+    gap: 0 20px;
+    margin-top: 12px;
+  }
+
+  .case__links a {
+    min-height: 40px;
+    border-bottom-color: transparent;
+    background: linear-gradient(var(--border-strong), var(--border-strong)) left calc(50% + 11px) / 100% 1px no-repeat;
+  }
+}
+
 .case__stack {
   display: flex;
   flex-wrap: wrap;

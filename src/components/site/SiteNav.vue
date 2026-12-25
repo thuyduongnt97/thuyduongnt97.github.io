@@ -214,4 +214,24 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
     font-size: 17px;
   }
 }
+
+/* Điện thoại nhỏ (320–380px): thu khoảng cách để logo + 4 nút vừa một hàng, không tràn ngang. */
+@media (max-width: 380px) {
+  .nav__inner {
+    gap: 12px;
+  }
+
+  .nav__actions {
+    gap: 4px;
+  }
+
+  .nav__icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .nav__cv {
+    padding: 0 12px;
+  }
+}
 </style>

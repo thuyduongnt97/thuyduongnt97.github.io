@@ -140,4 +140,13 @@ async function copyEmail() {
 .foot a:hover {
   color: var(--text);
 }
+
+@media (pointer: coarse) {
+  .foot a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    margin-block: -9px;
+  }
+}
 </style>

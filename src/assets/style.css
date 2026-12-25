@@ -55,7 +55,7 @@
    ========================================================= */
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 88px;
+  scroll-padding-top: calc(88px * var(--page-zoom, 1));
   background: var(--bg);
 }
 
@@ -111,6 +111,38 @@ img {
 .container {
   width: min(1200px, 100% - 40px);
   margin-inline: auto;
+}
+
+/* Màn rộng (2K, 4K, màn ngoài): phóng đều nav, nội dung và chân trang. Thiết kế dùng px cố định nên
+   nếu không phóng, trang co lại ~1200px giữa màn và chữ trông nhỏ. Lightbox và nền (dùng vw/vh) đứng ngoài. */
+@media (min-width: 1700px) {
+  :root {
+    --page-zoom: 1.1;
+  }
+}
+
+@media (min-width: 1900px) {
+  :root {
+    --page-zoom: 1.2;
+  }
+}
+
+@media (min-width: 2300px) {
+  :root {
+    --page-zoom: 1.4;
+  }
+}
+
+@media (min-width: 2900px) {
+  :root {
+    --page-zoom: 1.7;
+  }
+}
+
+.nav,
+main,
+.contact {
+  zoom: var(--page-zoom, 1);
 }
 
 .mono {
@@ -222,7 +254,9 @@ img {
   background: var(--chip);
   color: var(--muted);
   font: 500 12.5px/1.2 var(--font-mono);
-  white-space: nowrap;
+  /* Chip dài hơn khung (vd. "AI coding (...)" ở 320px) thì xuống dòng thay vì bị cắt. */
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .eyebrow {
