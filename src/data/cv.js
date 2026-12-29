@@ -200,11 +200,11 @@ export const projects = [
     bullets: {
       vi: [
         'Phụ trách kỹ thuật mảng Landing Page chiến dịch từ 08/2025 (ước lượng, phát triển, bảo trì): OMO "Gieo triệu mầm xanh", Athena.',
-        'Làm hiệu ứng kể chuyện theo cuộn trang (scrollytelling) cho chuỗi Emagazine Bất động sản và Công nghệ trên CafeF; tối ưu ảnh cho thiết bị di động.',
+        'Scrollytelling cho chuỗi Emagazine Bất động sản và Công nghệ trên CafeF; tối ưu ảnh cho di động.',
       ],
       en: [
-        'Technical owner of campaign landing pages since 08/2025 (estimation, development, maintenance): OMO "Gieo triệu mầm xanh", Athena.',
-        'Built scroll-driven storytelling for CafeF\'s real estate and technology Emagazine series; optimized images for mobile devices.',
+        'Technical owner of campaign landing pages since 08/2025 (estimation, build, upkeep): OMO, Athena.',
+        'Scrollytelling for CafeF\'s real estate and technology Emagazine series; mobile image optimization.',
       ],
     },
     links: [
@@ -242,8 +242,8 @@ export const otherProjects = [
     id: 'adtech',
     title: { vi: 'Hệ thống AdTech', en: 'AdTech Systems' },
     text: {
-      vi: 'AdServing, Tag Manager: tính năng mới (link tracking, báo cáo, API tạo tag) và vá bảo mật; công cụ giả lập quảng cáo PC/Mobile.',
-      en: 'AdServing and Tag Manager: new features (link tracking, reports, tag creation API) and security fixes; an ad preview simulator for PC and mobile.',
+      vi: 'Phát triển chính tool Ads Demo (demo quảng cáo PC/Mobile trên trang báo thật, nay chạy Laravel 12); AdServing, Tag Manager: tính năng mới (link tracking, báo cáo, API tạo tag) và vá bảo mật.',
+      en: 'Main developer of the Ads Demo tool (PC/mobile ad demos on real news pages, now on Laravel 12); AdServing and Tag Manager: new features (link tracking, reports, tag creation API) and security fixes.',
     },
     icon: 'shield',
   },
