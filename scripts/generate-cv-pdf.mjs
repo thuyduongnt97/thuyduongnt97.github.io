@@ -59,7 +59,8 @@ try {
   const portPath = join(profilePath, 'DevToolsActivePort')
   for (let attempt = 0; !existsSync(portPath); attempt++) {
     if (startupError) throw startupError
-    if (browser.exitCode !== null || attempt > 150) throw new Error(`Could not start browser. ${browserLog}`)
+    // Exit code 0 can mean the launcher handed off to an updated Edge build, which still writes DevToolsActivePort.
+    if ((browser.exitCode !== null && browser.exitCode !== 0) || attempt > 150) throw new Error(`Could not start browser. ${browserLog}`)
     await pause(100)
   }
   const port = Number(readFileSync(portPath, 'utf8').split(/\r?\n/)[0])

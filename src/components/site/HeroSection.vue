@@ -7,7 +7,7 @@ import { useLocale } from '../../composables/useLocale.js'
 const { t, isEn } = useLocale()
 
 const floats = [
-  { id: 'rn', text: 'React Native · Expo', tone: 'violet' },
+  { id: 'laravel', text: 'Laravel · Vue 3', tone: 'violet' },
   { id: 'pkce', text: 'OAuth 2.0 + PKCE', tone: 'cyan' },
   { id: 'ab', text: { vi: '309 box · 40 trang báo', en: '309 widgets · 40 sites' }, tone: 'blue' },
   { id: 'geo', text: '−92% GeoJSON', tone: 'mint' },

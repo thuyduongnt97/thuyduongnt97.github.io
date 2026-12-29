@@ -12,7 +12,7 @@ export const person = {
   nameEn: 'Nguyen Thi Thuy Duong',
   initials: 'TD',
   role: { vi: 'Fullstack Software Engineer', en: 'Fullstack Software Engineer' },
-  stackLine: 'Vue.js · React Native · PHP/Laravel',
+  stackLine: 'PHP/Laravel · Vue.js',
   location: { vi: 'Hà Nội, Việt Nam', en: 'Hanoi, Vietnam' },
   email: 'duongthuynt97@gmail.com',
   phone: '(+84) 983 688 206',
@@ -272,9 +272,9 @@ export const timeline = [
 ]
 
 export const skills = [
-  { id: 'frontend', title: { vi: 'Frontend', en: 'Frontend' }, items: ['Vue.js 3', 'Composition API', 'Inertia.js', 'PrimeVue', 'React', 'TypeScript', 'Svelte', 'JavaScript ES6+', 'HTML5', 'CSS3/SCSS', 'Tailwind CSS', 'GSAP ScrollTrigger'] },
-  { id: 'mobile', title: { vi: 'Mobile', en: 'Mobile' }, items: ['React Native', 'Expo Router', 'EAS Build', 'TanStack Query', 'Expo SecureStore', 'Deep Linking', 'Android'] },
   { id: 'backend', title: { vi: 'Backend', en: 'Backend' }, items: ['PHP', 'Laravel (7–13)', 'RESTful API', 'MySQL', 'Redis', 'Queue/Job', 'CodeIgniter'] },
+  { id: 'frontend', title: { vi: 'Frontend', en: 'Frontend' }, items: ['Vue.js 3', 'Composition API', 'Inertia.js', 'PrimeVue', 'TypeScript', 'Svelte', 'JavaScript ES6+', 'HTML5', 'CSS3/SCSS', 'Tailwind CSS', 'GSAP ScrollTrigger'] },
+  { id: 'mobile', title: { vi: 'Mobile (AI hỗ trợ)', en: 'Mobile (AI-assisted)' }, items: ['React', 'React Native', 'Expo Router', 'EAS Build', 'TanStack Query', 'Expo SecureStore', 'Deep Linking', 'Android'] },
   { id: 'security', title: { vi: 'Bảo mật & Chất lượng', en: 'Security & Quality' }, items: ['OAuth 2.0 + PKCE', 'SSO', 'SSRF/IDOR', 'PHPUnit', 'ESLint', 'Prettier'] },
   { id: 'data', title: { vi: 'Dữ liệu & Bản đồ', en: 'Data & Maps' }, items: ['QGIS', 'GeoJSON', 'Leaflet.js', 'Marker Clustering', 'MapSVG', 'ApexCharts', 'Chart.js'] },
   { id: 'tools', title: { vi: 'Công cụ & Làm việc nhóm', en: 'Tools & Teamwork' }, items: ['Git', 'Docker', 'Vite', 'Webpack', 'Linux', 'AI coding (Claude Code, Codex, Antigravity)', 'Mentoring', 'UAT & handover docs'] },
@@ -301,10 +301,10 @@ export const awards = {
 }
 
 export const seo = {
-  title: 'Nguyễn Thị Thùy Dương — Fullstack Software Engineer (Vue.js, React Native, Laravel)',
+  title: 'Nguyễn Thị Thùy Dương — Fullstack Software Engineer (PHP/Laravel, Vue.js)',
   description:
     'Fullstack Software Engineer 7+ năm tại VCCorp: nền tảng A/B Testing 309 box trên 40 trang báo, bản đồ WebGIS giảm 92% GeoJSON, app ShortLink bằng React Native.',
   socialTitle: 'Nguyễn Thị Thùy Dương · Fullstack Software Engineer',
-  socialDescription: 'Vue.js · React Native · PHP/Laravel · MySQL · Redis · WebGIS',
-  knowsAbout: ['Vue.js', 'React Native', 'TypeScript', 'Svelte', 'Laravel', 'PHP', 'MySQL', 'Redis', 'OAuth 2.0', 'QGIS', 'Leaflet.js', 'GeoJSON', 'A/B Testing'],
+  socialDescription: 'PHP/Laravel · Vue.js · MySQL · Redis · WebGIS',
+  knowsAbout: ['Laravel', 'PHP', 'Vue.js', 'MySQL', 'Redis', 'TypeScript', 'Svelte', 'React Native', 'OAuth 2.0', 'QGIS', 'Leaflet.js', 'GeoJSON', 'A/B Testing'],
 }
