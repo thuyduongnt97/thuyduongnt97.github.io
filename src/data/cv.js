@@ -267,7 +267,7 @@ export const timeline = [
   { date: '2023', kind: 'award', title: { vi: 'Nhân viên Xuất sắc VCCorp', en: 'VCCorp Outstanding Employee' } },
   { date: '2022', kind: 'ship', title: { vi: 'Viết lại Shortlink trên Laravel mới', en: 'Rewrote Shortlink on a newer Laravel' }, text: { vi: 'Cùng năm bắt đầu làm Emagazine CafeF.', en: 'Same year: started CafeF Emagazines.' } },
   { date: '2022', kind: 'award', title: { vi: 'Nhân viên Xuất sắc VCCorp', en: 'VCCorp Outstanding Employee' } },
-  { date: '2019', kind: 'role', title: { vi: 'Gia nhập VCCorp', en: 'Joined VCCorp' }, text: { vi: 'Fullstack Software Engineer.', en: 'Fullstack Software Engineer.' } },
+  { date: '2019', kind: 'role', title: { vi: 'Gia nhập VCCorp', en: 'Joined VCCorp' }, text: { vi: 'Fullstack Software Engineer, bắt đầu tham gia hệ thống Shortlink (short.bizfly.vn).', en: 'Fullstack Software Engineer; started on the Shortlink platform (short.bizfly.vn).' } },
   { date: '09/2018 – 05/2019', kind: 'role', title: { vi: 'Lập trình viên PHP, Viện Đại học Mở Hà Nội', en: 'PHP Developer, Hanoi Open University' }, text: { vi: 'Module xét tuyển, hồ sơ, học phí (CodeIgniter, MySQL); quản lý sinh viên, lịch học, điểm (Laravel).', en: 'Admissions, records and tuition modules (CodeIgniter, MySQL); student, schedule and grade management (Laravel).' } },
 ]
 
