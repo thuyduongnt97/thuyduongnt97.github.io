@@ -42,7 +42,7 @@ test('every project bullet on the site is printed word for word in the CV of the
 })
 
 test('the English CV carries the same numbers as the Vietnamese one', () => {
-  for (const fact of ['7+ years at VCCorp', '309 widgets across 40 news sites', '92%', '33 MB → 2.5 MB', '2M+ clicks', '30+ interactive ad boxes', '36 admin screens', 'end to end in 3 weeks', '2022, 2023, 2025']) {
+  for (const fact of ['7+ years at VCCorp', '309 widgets across 40 news sites', '92%', '33 MB → 2.5 MB', '2M+ clicks', '30+ interactive ad boxes', '36 admin screens', 'React Native + TypeScript in 3 weeks', '2022, 2023, 2025']) {
     assert.ok(cvTextEn.includes(fact), `"${fact}" missing from the English CV`)
   }
   for (const project of projects) {

@@ -28,8 +28,8 @@ export const person = {
     en: 'I build products end to end, from the database and API to web and mobile interfaces.',
   },
   summary: {
-    vi: '7+ năm tại VCCorp. Xây từ đầu nền tảng A/B Testing vận hành 309 box quảng cáo trên 40 trang báo, giảm 92% dung lượng dữ liệu bản đồ cho 2 cổng thông tin Nhà nước, và làm app ShortLink bằng React Native trong 3 tuần.',
-    en: '7+ years at VCCorp. Built from scratch an A/B testing platform serving 309 ad widgets across 40 news sites, cut map data by 92% for two government portals, and shipped a React Native ShortLink app in 3 weeks.',
+    vi: '7+ năm tại VCCorp. Xây từ đầu nền tảng A/B Testing vận hành 309 box quảng cáo trên 40 trang báo, giảm 92% dung lượng dữ liệu bản đồ cho 2 cổng thông tin Nhà nước, và làm app ShortLink (React Native, có AI hỗ trợ) trong 3 tuần.',
+    en: '7+ years at VCCorp. Built from scratch an A/B testing platform serving 309 ad widgets across 40 news sites, cut map data by 92% for two government portals, and shipped a ShortLink app (React Native, AI-assisted) in 3 weeks.',
   },
 }
 
@@ -58,14 +58,14 @@ export const projects = [
     stack: ['React Native', 'Expo', 'TypeScript', 'OAuth 2.0 + PKCE', 'Laravel', 'MySQL', 'Redis', 'Queue'],
     bullets: {
       vi: [
-        'Phụ trách toàn bộ <strong>app ShortLink Mobile bằng React Native + TypeScript</strong> trong 3 tuần (12/2026), dùng AI coding để tăng tốc: dashboard biểu đồ click, quản lý link, tạo link kèm mã QR, báo cáo chiến dịch; APK Android build qua EAS đã phát hành nghiệm thu nội bộ.',
+        'Phụ trách app ShortLink Mobile bằng React Native + TypeScript trong 3 tuần (12/2026), dùng AI coding để tăng tốc: dashboard biểu đồ click, quản lý link, tạo link kèm mã QR, báo cáo chiến dịch; APK Android build qua EAS đã phát hành nghiệm thu nội bộ.',
         'Xây <strong>Mobile API trên Laravel</strong> và đăng nhập Bizfly SSO bằng <strong>OAuth 2.0 + PKCE (S256)</strong>; token có thời hạn lưu trong SecureStore; nhận link chia sẻ từ app khác; cache và retry bằng TanStack Query.',
         '<strong>Phát triển chính</strong>; viết lại hệ thống trên Laravel mới (2022): schema MySQL, CMS quản trị, đồng bộ key lên <strong>Redis</strong> cho dịch vụ redirect; đổi URL đích không cần in lại mã QR.',
         'Quét mã độc <strong>VirusTotal</strong> qua hàng đợi (giới hạn tần suất bằng Redis, retry khi lỗi 429, quét lại định kỳ); dashboard thống kê <strong>2 triệu+ lượt click/tài khoản</strong> theo vị trí, thiết bị, nguồn.',
         'Khắc phục <strong>2 đợt pentest</strong> (10 và 12/2026): chặn SSRF (kiểm tra DNS/IP, kiểm tra từng bước redirect), vá IDOR bằng Policy, bổ sung test bảo mật bằng PHPUnit.',
       ],
       en: [
-        'Owned the <strong>ShortLink Mobile app in React Native + TypeScript</strong> end to end in 3 weeks (12/2026), using AI coding tools to move faster: click-chart dashboard, link management, QR link creation, campaign reports; Android APK (EAS build) in internal acceptance testing.',
+        'Led the ShortLink Mobile app in React Native + TypeScript in 3 weeks (12/2026), using AI coding tools to move faster: click-chart dashboard, link management, QR link creation, campaign reports; Android APK (EAS build) in internal acceptance testing.',
         'Built the <strong>Laravel Mobile API</strong> and Bizfly SSO sign-in with <strong>OAuth 2.0 + PKCE (S256)</strong>; expiring tokens kept in SecureStore; accepts links shared from other apps; caching and retries with TanStack Query.',
         '<strong>Main developer</strong>; rewrote the system on a newer Laravel (2022): MySQL schema, admin CMS, and <strong>Redis</strong> key sync for the redirect service; destinations change without reprinting QR codes.',
         '<strong>VirusTotal</strong> malware scanning through a queue (Redis rate limiting, retry on HTTP 429, periodic rescans); analytics for <strong>2M+ clicks per account</strong> by location, device and source.',
@@ -81,7 +81,7 @@ export const projects = [
         caption: { vi: 'Dashboard web', en: 'Web dashboard' },
       },
     ],
-    cvFacts: ['2019 – Nay', 'React Native + TypeScript', '3 tuần', 'Phụ trách toàn bộ', 'dùng AI coding', 'OAuth 2.0 + PKCE (S256)', '2 triệu+ lượt click/tài khoản', '2 đợt pentest'],
+    cvFacts: ['2019 – Nay', 'React Native + TypeScript', '3 tuần', 'Phụ trách app ShortLink', 'dùng AI coding', 'OAuth 2.0 + PKCE (S256)', '2 triệu+ lượt click/tài khoản', '2 đợt pentest'],
   },
   {
     id: 'ab-testing',
