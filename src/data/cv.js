@@ -28,8 +28,8 @@ export const person = {
     en: 'I build products end to end, from the database and API to web and mobile interfaces.',
   },
   summary: {
-    vi: '7+ năm tại VCCorp. Xây từ đầu nền tảng A/B Testing vận hành 309 box quảng cáo trên 40 trang báo, giảm 92% dung lượng dữ liệu bản đồ cho 2 cổng thông tin Nhà nước, và làm app ShortLink (React Native, có AI hỗ trợ) trong 3 tuần.',
-    en: '7+ years at VCCorp. Built from scratch an A/B testing platform serving 309 ad widgets across 40 news sites, cut map data by 92% for two government portals, and shipped a ShortLink app (React Native, AI-assisted) in 3 weeks.',
+    vi: '7+ năm tại VCCorp. Xây từ đầu CMS cho nền tảng A/B Testing (kết nối API backend), quản lý 309 box quảng cáo trên 40 trang báo, giảm 92% dung lượng dữ liệu bản đồ cho 2 cổng thông tin Nhà nước, và làm app ShortLink (React Native, có AI hỗ trợ) trong 3 tuần.',
+    en: '7+ years at VCCorp. Built from scratch the CMS for an A/B testing platform (integrated with backend APIs), managing 309 ad widgets across 40 news sites, cut map data by 92% for two government portals, and shipped a ShortLink app (React Native, AI-assisted) in 3 weeks.',
   },
 }
 
@@ -86,17 +86,17 @@ export const projects = [
   {
     id: 'ab-testing',
     period: { vi: '07/2023 – Nay', en: '07/2023 – Present' },
-    kicker: { vi: 'Xây từ đầu · Phát triển chính', en: 'Built from scratch · Main developer' },
-    title: { vi: 'Nền tảng Recommendation & A/B Testing tự phục vụ', en: 'Self-Service Recommendation & A/B Testing Platform' },
+    kicker: { vi: 'Xây từ đầu CMS · Phát triển chính', en: 'CMS built from scratch · Main developer' },
+    title: { vi: 'CMS nền tảng Recommendation & A/B Testing', en: 'Recommendation & A/B Testing Platform CMS' },
     metric: { value: '309', label: { vi: 'box đang chạy trên 40 trang báo', en: 'live widgets across 40 news sites' } },
     stack: ['Laravel 8', 'Vue 3', 'Inertia.js', 'PrimeVue', 'ApexCharts'],
     bullets: {
       vi: [
-        '<strong>Xây từ đầu với vai trò phát triển chính.</strong> CMS sinh mã JS riêng cho từng vị trí quảng cáo từ template và đẩy thẳng lên CDN có xác thực TOTP, đang vận hành <strong>309 box trên 40 trang báo</strong> (PC, Mobile, App).',
+        '<strong>Xây từ đầu CMS với vai trò phát triển chính</strong>, kết nối API backend; sinh mã JS cho từng vị trí quảng cáo từ template, đẩy lên CDN có xác thực TOTP, đang quản lý <strong>309 box trên 40 trang báo</strong> (PC, Mobile, App).',
         'Wizard cấu hình thử nghiệm A/B nhiều giai đoạn (chia traffic theo tỷ lệ), dashboard kết quả kiểm định thống kê (FDR 0,05) từ BigData; phân quyền theo site; gọi API có retry backoff và cảnh báo Telegram chống trùng lặp.',
       ],
       en: [
-        '<strong>Built from scratch as main developer.</strong> The CMS generates per-placement JS from templates and pushes it straight to a TOTP-protected CDN, now serving <strong>309 widgets across 40 news sites</strong> (PC, mobile, app).',
+        '<strong>Built the CMS from scratch as main developer</strong>, integrated with the Recommendation/BigData backend APIs; generates per-placement JS from templates and pushes it to a TOTP-protected CDN, now managing <strong>309 widgets across 40 news sites</strong> (PC, mobile, app).',
         'Multi-phase A/B experiment wizard (traffic split by ratio) and a dashboard of BigData\'s statistical results (FDR 0.05); per-site permissions; API calls with backoff retry and de-duplicated Telegram alerts.',
       ],
     },
@@ -268,7 +268,7 @@ export const timeline = [
   { date: '06/2024', kind: 'ship', title: { vi: 'Shortlink: chặn URL trỏ về IP nội bộ', en: 'Shortlink: blocked URLs resolving to internal IPs' }, text: { vi: 'Kiểm tra IP của host khi tạo link.', en: 'Host IP check when creating links.' } },
   { date: '11/2023', kind: 'ship', title: { vi: 'Tool Tag Manager', en: 'Tag Manager tool' }, text: { vi: 'API tạo tag, phân quyền, helpdesk, container Admicro; chuyển lên PHP 7.4.', en: 'Tag creation API, permissions, helpdesk, Admicro container; moved to PHP 7.4.' } },
   { date: '08/2023', kind: 'ship', title: { vi: 'Bản đồ 22 dự án cao tốc Bắc – Nam', en: 'North–South expressway map (22 projects)' }, text: { vi: 'Báo Giao Thông, MapSVG.', en: 'Giao Thong newspaper, MapSVG.' } },
-  { date: '07/2023', kind: 'ship', title: { vi: 'Khởi tạo nền tảng A/B Testing', en: 'Started the A/B testing platform' }, text: { vi: 'Xây từ đầu; nay vận hành 309 box trên 40 trang báo.', en: 'Built from scratch; now serving 309 widgets on 40 sites.' } },
+  { date: '07/2023', kind: 'ship', title: { vi: 'Khởi tạo CMS A/B Testing', en: 'Started the A/B testing CMS' }, text: { vi: 'Xây từ đầu CMS; nay quản lý 309 box trên 40 trang báo.', en: 'Built the CMS from scratch; now managing 309 widgets on 40 sites.' } },
   { date: '2023', kind: 'award', title: { vi: 'Nhân viên Xuất sắc VCCorp', en: 'VCCorp Outstanding Employee' } },
   { date: '10/2022', kind: 'ship', title: { vi: 'Tool Adserving', en: 'Adserving tool' }, text: { vi: 'Quản lý agency, brand, tracking bên thứ ba, đăng nhập SSO (Laravel 7, Vue).', en: 'Agency and brand management, third-party tracking, SSO login (Laravel 7, Vue).' } },
   { date: '2022', kind: 'ship', title: { vi: 'Viết lại Shortlink trên Laravel mới', en: 'Rewrote Shortlink on a newer Laravel' }, text: { vi: 'Cùng năm bắt đầu làm Emagazine CafeF.', en: 'Same year: started CafeF Emagazines.' } },
