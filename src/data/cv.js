@@ -92,11 +92,11 @@ export const projects = [
     stack: ['Laravel 8', 'Vue 3', 'Inertia.js', 'PrimeVue', 'ApexCharts'],
     bullets: {
       vi: [
-        '<strong>Xây từ đầu CMS với vai trò phát triển chính</strong>, kết nối API backend; sinh mã JS cho từng vị trí quảng cáo từ template, đẩy lên CDN có xác thực TOTP, đang quản lý <strong>309 box trên 40 trang báo</strong> (PC, Mobile, App).',
+        '<strong>Xây từ đầu CMS với vai trò phát triển chính</strong>, kết nối API backend; thay macro trong JS core bằng cấu hình của từng box, đẩy lên CDN có xác thực TOTP, đang quản lý <strong>309 box trên 40 trang báo</strong> (PC, Mobile, App).',
         'Wizard cấu hình thử nghiệm A/B nhiều giai đoạn (chia traffic theo tỷ lệ), dashboard kết quả kiểm định thống kê (FDR 0,05) từ BigData; phân quyền theo site; gọi API có retry backoff và cảnh báo Telegram chống trùng lặp.',
       ],
       en: [
-        '<strong>Built the CMS from scratch as main developer</strong>, integrated with the Recommendation/BigData backend APIs; generates per-placement JS from templates and pushes it to a TOTP-protected CDN, now managing <strong>309 widgets across 40 news sites</strong> (PC, mobile, app).',
+        '<strong>Built the CMS from scratch as main developer</strong>, integrated with the Recommendation/BigData backend APIs; replaces macros in the shared JS core with each widget\'s settings and pushes the result to a TOTP-protected CDN, now managing <strong>309 widgets across 40 news sites</strong> (PC, mobile, app).',
         'Multi-phase A/B experiment wizard (traffic split by ratio) and a dashboard of BigData\'s statistical results (FDR 0.05); per-site permissions; API calls with backoff retry and de-duplicated Telegram alerts.',
       ],
     },
